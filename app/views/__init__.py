@@ -1,0 +1,11 @@
+"""
+Представления (views) приложения.
+"""
+from flask import Blueprint
+
+main_bp = Blueprint("main", __name__)
+
+from app.views import routes
+
+
+

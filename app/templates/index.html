@@ -1,0 +1,187 @@
+{% extends "base.html" %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero-section" id="hero">
+    <div class="container">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="title-part-1">ЗАЩИТА ИНТЕРЕСОВ</span>
+                    <span class="title-part-2">ЮРИДИЧЕСКИХ</span>
+                    <span class="title-part-3">И ФИЗИЧЕСКИХ ЛИЦ</span>
+                </h1>
+                <p class="hero-description">
+                    Мы защищаем ваши интересы в судах, разрешаем сложные юридические вопросы, 
+                    обеспечиваем надежную правовую поддержку бизнеса и физических лиц
+                </p>
+                <button class="btn btn-primary">Получить консультацию</button>
+            </div>
+            <div class="hero-image">
+                <div class="image-placeholder">
+                    <span class="placeholder-text">Фото клиента</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Блок статистики -->
+<section class="stats-section" id="stats">
+    <div class="container">
+        <div class="stats-bar">
+            <div class="stat-item stat-item-left">
+                <div class="stat-number" data-target="300">0</div>
+                <div class="stat-label">Выиграно дел</div>
+            </div>
+            <div class="stat-item stat-item-center">
+                <div class="stat-number" data-target="18" data-suffix=" лет">0</div>
+                <div class="stat-label">Юридической практики</div>
+            </div>
+            <div class="stat-item stat-item-right">
+                <div class="stat-number" data-target="6" data-suffix=" млрд ₽">0</div>
+                <div class="stat-label">Сэкономлено для клиентов</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- Услуги -->
+<section class="services-section" id="services">
+    <div class="container">
+        <h2 class="section-title">НАШИ УСЛУГИ</h2>
+        
+        <div class="services-grid">
+            <!-- Услуга 1 -->
+            <div class="service-card">
+                <div class="service-header">
+                    <img src="{{ url_for('static', filename='img/cadastre.png') }}" alt="Недвижимость и кадастр" class="service-icon">
+                    <h3 class="service-title">Недвижимость и кадастр</h3>
+                </div>
+                <ul class="service-list">
+                    <li>Заключение договоров аренды, регистрация прав</li>
+                    <li>Оформление прав на недвижимость и земельные участки</li>
+                    <li>Легализация перепланировок</li>
+                    <li>Кадастровые работы</li>
+                </ul>
+                <button class="btn btn-service btn-green">Подробнее</button>
+            </div>
+            
+            <!-- Услуга 2 -->
+            <div class="service-card">
+                <div class="service-header">
+                    <img src="{{ url_for('static', filename='img/Judicial work.png') }}" alt="Судебная работа" class="service-icon">
+                    <h3 class="service-title">Судебная работа</h3>
+                </div>
+                <ul class="service-list">
+                    <li>Взыскание убытков и ущерба</li>
+                    <li>Споры из договоров</li>
+                    <li>Трудовые споры</li>
+                    <li>Защита прав потребителей</li>
+                </ul>
+                <button class="btn btn-service btn-purple">Подробнее</button>
+            </div>
+            
+            <!-- Услуга 3 -->
+            <div class="service-card">
+                <div class="service-header">
+                    <img src="{{ url_for('static', filename='img/Representation in courts.png') }}" alt="Представление в судах" class="service-icon">
+                    <h3 class="service-title">Представление в судах</h3>
+                </div>
+                <ul class="service-list">
+                    <li>Суды общей юрисдикции</li>
+                    <li>Арбитражные суды</li>
+                    <li>Подготовка процессуальных документов</li>
+                    <li>Сбор доказательств</li>
+                </ul>
+                <button class="btn btn-service btn-green">Подробнее</button>
+            </div>
+            
+            <!-- Услуга 4 -->
+            <div class="service-card">
+                <div class="service-header">
+                    <img src="{{ url_for('static', filename='img/Enforcement proceedings.png') }}" alt="Исполнительное производство" class="service-icon">
+                    <h3 class="service-title">Исполнительное производство</h3>
+                </div>
+                <ul class="service-list">
+                    <li>Взыскание дебиторской задолженности</li>
+                    <li>Работа по исполнительным листам</li>
+                    <li>Контроль исполнения решений</li>
+                </ul>
+                <button class="btn btn-service btn-purple">Подробнее</button>
+            </div>
+            
+            <!-- Услуга 5 -->
+            <div class="service-card">
+                <div class="service-header">
+                    <img src="{{ url_for('static', filename='img/Construction.png') }}" alt="Строительство" class="service-icon">
+                    <h3 class="service-title">Строительство</h3>
+                </div>
+                <ul class="service-list">
+                    <li>Разрешение на строительство</li>
+                    <li>Ввод объектов в эксплуатацию</li>
+                    <li>Согласование перепланировок</li>
+                    <li>Техническая экспертиза</li>
+                </ul>
+                <button class="btn btn-service btn-green">Подробнее</button>
+            </div>
+            
+            <!-- Услуга 6 -->
+            <div class="service-card">
+                <div class="service-header">
+                    <img src="{{ url_for('static', filename='img/Administrative matters.png') }}" alt="Административные дела" class="service-icon">
+                    <h3 class="service-title">Административные дела</h3>
+                </div>
+                <ul class="service-list">
+                    <li>Административные правонарушения</li>
+                    <li>Обжалование постановлений</li>
+                    <li>Предписания контролирующих органов</li>
+                    <li>Налоговый учёт</li>
+                </ul>
+                <button class="btn btn-service btn-purple">Подробнее</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Форма консультации -->
+<section class="consultation-section" id="consultation">
+    <div class="container">
+        <div class="consultation-wrapper">
+            <div class="consultation-left">
+                <div class="consultation-image">
+                    <img src="{{ url_for('static', filename='img/Book.png') }}" alt="Книга" class="book-image">
+                </div>
+            </div>
+            
+            <div class="consultation-right">
+                <h2 class="section-title">ОСТАВЬТЕ ЗАЯВКУ</h2>
+                <p class="section-subtitle">Оставьте заявку и мы свяжемся с вами в ближайшее время</p>
+                
+                <form class="consultation-form" method="POST" action="#">
+                    <div class="form-group">
+                        <input type="text" name="name" placeholder="Ваше имя" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <input type="tel" name="phone" placeholder="Номер телефона" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <input type="text" name="question" placeholder="Ваш вопрос" required>
+                    </div>
+                    
+                    <div class="form-checkbox">
+                        <input type="checkbox" id="consent" name="consent" required>
+                        <label for="consent">Даю согласие на обработку моих персональных данных</label>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary btn-block">Отправить</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
+

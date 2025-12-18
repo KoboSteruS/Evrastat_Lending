@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Судебный юрист по арбитражным и гражданским делам">
+    <title>{% block title %}Степан Ножнов - Судебный юрист{% endblock %}</title>
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/main.css') }}">
+    
+    {% block extra_head %}{% endblock %}
+</head>
+<body>
+    <!-- Навигация -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-content">
+                <div class="navbar-brand">
+                    <img src="{{ url_for('static', filename='img/Logo.png') }}" alt="ЕВСТРАТОВ" class="logo-image">
+                    <span class="brand-name">ЕВСТРАТОВ</span>
+                </div>
+                <ul class="navbar-menu">
+                    <li><a href="#hero" class="nav-link">Главная</a></li>
+                    <li><a href="#services" class="nav-link">Услуги</a></li>
+                    <li><a href="#about" class="nav-link">О нас</a></li>
+                </ul>
+                <div class="navbar-contacts">
+                    <div class="contact-item">
+                        <img src="{{ url_for('static', filename='img/Phone.png') }}" alt="Телефон" class="contact-icon">
+                        <span class="contact-text">+7 964 318-88-81</span>
+                    </div>
+                    <div class="contact-item">
+                        <img src="{{ url_for('static', filename='img/EMAIL.png') }}" alt="Email" class="contact-icon">
+                        <span class="contact-text">ievstratov@yandex.ru</span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon"></span>
+                        <span class="contact-text">ул. Андропова, д. 15, оф. 304</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Основной контент -->
+    <main class="main-content">
+        {% block content %}{% endblock %}
+    </main>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-contacts">
+                    <h3 class="footer-title">КОНТАКТЫ</h3>
+                    <div class="footer-contact-item">
+                        <img src="{{ url_for('static', filename='img/Phone.png') }}" alt="Телефон" class="footer-icon">
+                        <span>+7 964 318-56-81</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <span class="footer-icon"></span>
+                        <span>ул. Андропова, д. 15, оф. 304, р. Петрозаводск</span>
+                    </div>
+                </div>
+                <div class="footer-menu">
+                    <h3 class="footer-title">МЕНЮ</h3>
+                    <ul class="footer-menu-list">
+                        <li><a href="#hero">Главная</a></li>
+                        <li><a href="#services">Услуги</a></li>
+                    </ul>
+                    <div class="footer-social">
+                        <a href="#" class="social-icon">
+                            <img src="{{ url_for('static', filename='img/TG.png') }}" alt="Telegram">
+                        </a>
+                        <a href="#" class="social-icon">
+                            <img src="{{ url_for('static', filename='img/VK.png') }}" alt="VK">
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+    {% block extra_scripts %}{% endblock %}
+</body>
+</html>
+
+
+
